@@ -93,7 +93,7 @@ jobs:
 
       - name: Extract metadata (tags, labels) for Docker Hub
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
