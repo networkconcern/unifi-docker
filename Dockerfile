@@ -1,4 +1,4 @@
-FROM golang:1.22-bullseye AS permset
+FROM golang:1.24-bullseye AS permset
 WORKDIR /src
 RUN git clone https://github.com/networkconcern/permset.git /src && \
     mkdir -p /out && \
